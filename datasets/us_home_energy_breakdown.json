@@ -1,0 +1,653 @@
+{
+  "sourceUrls": [
+    "https://www.eia.gov/consumption/residential/data/2020/c&e/xls/ce5.1a.xlsx",
+    "https://www.eia.gov/consumption/residential/data/2020/c&e/xls/ce5.1b.xlsx",
+    "https://www.eia.gov/consumption/residential/data/2020/c&e/xls/ce2.1.xlsx",
+    "https://www.eia.gov/consumption/residential/data/2020/csv/recs2020_public_v7.csv",
+    "https://www.eia.gov/consumption/residential/data/2020/xls/RECS%202020%20Codebook%20for%20Public%20File%20-%20v7.xlsx",
+    "https://standby.lbl.gov/",
+    "https://www.eia.gov/consumption/residential/data/2024/index.php?view=consumption",
+    "https://www.energystar.gov/sites/default/files/2024-08/2024%20Quick%20Reference%20Guide%20for%20Promoting%20ES%20Certified%20Products.pdf#page=14",
+    "https://www.energystar.gov/products/freezers",
+    "https://www.energystar.gov/products/dishwashers/key_product_criteria",
+    "https://www.energystar.gov/productfinder/product/certified-clothes-washers/details/2472838/export/pdf/download",
+    "https://www.energystar.gov/productfinder/product/certified-clothes-dryers/details/2403712/export/pdf/download",
+    "https://www.energystar.gov/sites/default/files/2025-01/ENERGY%20STAR%20Version%206.2%20Central%20Air%20Conditioner%20and%20Heat%20Pump%20Final%20Specification.pdf#page=7",
+    "https://www.energystar.gov/products/air_source_heat_pumps/key-product-criteria",
+    "https://www.energystar.gov/products/furnaces/key_product_criteria",
+    "https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria",
+    "https://www.energystar.gov/sites/default/files/2024-08/2024%20Quick%20Reference%20Guide%20for%20Promoting%20ES%20Certified%20Products.pdf",
+    "https://www.energystar.gov/saveathome/heating-cooling/replace",
+    "https://www.energystar.gov/about/how-energy-star-protects-environment/energy-efficiency"
+  ],
+  "observationPeriod": "RECS 2020 (2024 revision); appliance cohort age 5–9 years in 2020 (~2011–2015 manufacture/purchase); ENERGY STAR 2023–2026; standby synthesis undated",
+  "fetchedAt": "2026-12-19",
+  "units": {
+    "consumption": "billion kWh; kWh per household",
+    "percent": "share of all household electricity"
+  },
+  "note": "Residual includes unallocated appliances, rounding and suppressed categories; televisions and related equipment are a subset of electronics; standby cannot be separated from RECS.",
+  "records": [
+    {
+      "climateRegion": "All homes",
+      "totalBillionKwh": 1305.0,
+      "averageHouseholdKwh": 10566.0,
+      "categories": {
+        "hvac": {
+          "billionKwh": 521.1,
+          "percent": 39.93
+        },
+        "waterHeating": {
+          "billionKwh": 156.2,
+          "percent": 11.97
+        },
+        "laundry": {
+          "billionKwh": 63.0,
+          "percent": 4.83
+        },
+        "lighting": {
+          "billionKwh": 80.8,
+          "percent": 6.19
+        },
+        "evCharging": {
+          "billionKwh": 3.2,
+          "percent": 0.25
+        },
+        "refrigeration": {
+          "billionKwh": 126.5,
+          "percent": 9.69
+        },
+        "cooking": {
+          "billionKwh": 36.0,
+          "percent": 2.76
+        },
+        "dishwashers": {
+          "billionKwh": 9.6,
+          "percent": 0.74
+        },
+        "tvAndRelated": {
+          "billionKwh": 75.7,
+          "percent": 5.8
+        },
+        "poolAndSpa": {
+          "billionKwh": 28.8,
+          "percent": 2.21
+        },
+        "otherIncludingUnallocatedAndSuppressed": {
+          "billionKwh": 204.1,
+          "percent": 15.64
+        }
+      },
+      "suppressedCategories": []
+    },
+    {
+      "climateRegion": "Very cold and Cold",
+      "totalBillionKwh": 384.0,
+      "averageHouseholdKwh": 9043.0,
+      "categories": {
+        "hvac": {
+          "billionKwh": 139.7,
+          "percent": 36.38
+        },
+        "waterHeating": {
+          "billionKwh": 39.5,
+          "percent": 10.29
+        },
+        "laundry": {
+          "billionKwh": 20.4,
+          "percent": 5.31
+        },
+        "lighting": {
+          "billionKwh": 25.8,
+          "percent": 6.72
+        },
+        "evCharging": {
+          "billionKwh": 0.9,
+          "percent": 0.23
+        },
+        "refrigeration": {
+          "billionKwh": 43.0,
+          "percent": 11.2
+        },
+        "cooking": {
+          "billionKwh": 12.0,
+          "percent": 3.12
+        },
+        "dishwashers": {
+          "billionKwh": 3.4,
+          "percent": 0.89
+        },
+        "tvAndRelated": {
+          "billionKwh": 24.9,
+          "percent": 6.48
+        },
+        "poolAndSpa": {
+          "billionKwh": 8.0,
+          "percent": 2.08
+        },
+        "otherIncludingUnallocatedAndSuppressed": {
+          "billionKwh": 66.4,
+          "percent": 17.29
+        }
+      },
+      "suppressedCategories": []
+    },
+    {
+      "climateRegion": "Mixed-humid",
+      "totalBillionKwh": 425.0,
+      "averageHouseholdKwh": 11556.0,
+      "categories": {
+        "hvac": {
+          "billionKwh": 175.5,
+          "percent": 41.29
+        },
+        "waterHeating": {
+          "billionKwh": 57.8,
+          "percent": 13.6
+        },
+        "laundry": {
+          "billionKwh": 20.9,
+          "percent": 4.92
+        },
+        "lighting": {
+          "billionKwh": 26.0,
+          "percent": 6.12
+        },
+        "evCharging": {
+          "billionKwh": 0.8,
+          "percent": 0.19
+        },
+        "refrigeration": {
+          "billionKwh": 37.5,
+          "percent": 8.82
+        },
+        "cooking": {
+          "billionKwh": 11.4,
+          "percent": 2.68
+        },
+        "dishwashers": {
+          "billionKwh": 2.9,
+          "percent": 0.68
+        },
+        "tvAndRelated": {
+          "billionKwh": 23.1,
+          "percent": 5.44
+        },
+        "poolAndSpa": {
+          "billionKwh": 6.9,
+          "percent": 1.62
+        },
+        "otherIncludingUnallocatedAndSuppressed": {
+          "billionKwh": 62.2,
+          "percent": 14.64
+        }
+      },
+      "suppressedCategories": []
+    },
+    {
+      "climateRegion": "Mixed-dry and Hot-dry",
+      "totalBillionKwh": 130.0,
+      "averageHouseholdKwh": 8665.0,
+      "categories": {
+        "hvac": {
+          "billionKwh": 49.9,
+          "percent": 38.38
+        },
+        "waterHeating": {
+          "billionKwh": 8.4,
+          "percent": 6.46
+        },
+        "laundry": {
+          "billionKwh": 5.2,
+          "percent": 4.0
+        },
+        "lighting": {
+          "billionKwh": 8.6,
+          "percent": 6.62
+        },
+        "evCharging": {
+          "billionKwh": 0.7,
+          "percent": 0.54
+        },
+        "refrigeration": {
+          "billionKwh": 14.9,
+          "percent": 11.46
+        },
+        "cooking": {
+          "billionKwh": 3.4,
+          "percent": 2.62
+        },
+        "dishwashers": {
+          "billionKwh": 1.0,
+          "percent": 0.77
+        },
+        "tvAndRelated": {
+          "billionKwh": 9.3,
+          "percent": 7.15
+        },
+        "poolAndSpa": {
+          "billionKwh": 4.1,
+          "percent": 3.15
+        },
+        "otherIncludingUnallocatedAndSuppressed": {
+          "billionKwh": 24.5,
+          "percent": 18.85
+        }
+      },
+      "suppressedCategories": []
+    },
+    {
+      "climateRegion": "Hot-humid",
+      "totalBillionKwh": 307.0,
+      "averageHouseholdKwh": 13781.0,
+      "categories": {
+        "hvac": {
+          "billionKwh": 140.5,
+          "percent": 45.77
+        },
+        "waterHeating": {
+          "billionKwh": 40.9,
+          "percent": 13.32
+        },
+        "laundry": {
+          "billionKwh": 13.6,
+          "percent": 4.43
+        },
+        "lighting": {
+          "billionKwh": 15.9,
+          "percent": 5.18
+        },
+        "evCharging": {
+          "billionKwh": 0.3,
+          "percent": 0.1
+        },
+        "refrigeration": {
+          "billionKwh": 24.7,
+          "percent": 8.05
+        },
+        "cooking": {
+          "billionKwh": 7.3,
+          "percent": 2.38
+        },
+        "dishwashers": {
+          "billionKwh": 1.7,
+          "percent": 0.55
+        },
+        "tvAndRelated": {
+          "billionKwh": 14.9,
+          "percent": 4.85
+        },
+        "poolAndSpa": {
+          "billionKwh": 8.3,
+          "percent": 2.7
+        },
+        "otherIncludingUnallocatedAndSuppressed": {
+          "billionKwh": 38.9,
+          "percent": 12.67
+        }
+      },
+      "suppressedCategories": []
+    },
+    {
+      "climateRegion": "Marine",
+      "totalBillionKwh": 58.0,
+      "averageHouseholdKwh": 8410.0,
+      "categories": {
+        "hvac": {
+          "billionKwh": 15.4,
+          "percent": 26.55
+        },
+        "waterHeating": {
+          "billionKwh": 9.5,
+          "percent": 16.38
+        },
+        "laundry": {
+          "billionKwh": 2.9,
+          "percent": 5.0
+        },
+        "lighting": {
+          "billionKwh": 4.5,
+          "percent": 7.76
+        },
+        "evCharging": {
+          "billionKwh": 0.4,
+          "percent": 0.69
+        },
+        "refrigeration": {
+          "billionKwh": 6.3,
+          "percent": 10.86
+        },
+        "cooking": {
+          "billionKwh": 1.9,
+          "percent": 3.28
+        },
+        "dishwashers": {
+          "billionKwh": 0.6,
+          "percent": 1.03
+        },
+        "tvAndRelated": {
+          "billionKwh": 3.5,
+          "percent": 6.03
+        },
+        "poolAndSpa": {
+          "billionKwh": 1.4,
+          "percent": 2.41
+        },
+        "otherIncludingUnallocatedAndSuppressed": {
+          "billionKwh": 11.6,
+          "percent": 20.0
+        }
+      },
+      "suppressedCategories": []
+    }
+  ],
+  "applianceReplacementBenchmarks": [
+    {
+      "appliance": "Top-freezer refrigerator",
+      "oldCohort2020": {
+        "unweightedN": 1474,
+        "weightedHomes": 10904086,
+        "meanAnnualEnergy": 481.28
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 486,
+        "weightedHomes": 3774006,
+        "meanAnnualEnergy": 382.65
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "AGERFRI1",
+      "endUseVariable": "KWHRFG1",
+      "filters": {
+        "TYPERFR1": 3,
+        "SIZRFRI1": [
+          2,
+          3
+        ]
+      },
+      "newEnergyStarReference": {
+        "value": 360,
+        "unit": "kWh/year",
+        "description": "ENERGY STAR typical top-freezer refrigerator",
+        "sourceUrl": "https://www.energystar.gov/sites/default/files/2024-08/2024%20Quick%20Reference%20Guide%20for%20Promoting%20ES%20Certified%20Products.pdf#page=14",
+        "period": "2024 guide"
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Side-by-side refrigerator",
+      "oldCohort2020": {
+        "unweightedN": 1667,
+        "weightedHomes": 10805120,
+        "meanAnnualEnergy": 687.72
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 645,
+        "weightedHomes": 4086069,
+        "meanAnnualEnergy": 620.11
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "AGERFRI1",
+      "endUseVariable": "KWHRFG1",
+      "filters": {
+        "TYPERFR1": 2,
+        "SIZRFRI1": [
+          3,
+          4
+        ]
+      },
+      "newEnergyStarReference": {
+        "value": 630,
+        "unit": "kWh/year",
+        "description": "ENERGY STAR typical side-by-side refrigerator",
+        "sourceUrl": "https://www.energystar.gov/sites/default/files/2024-08/2024%20Quick%20Reference%20Guide%20for%20Promoting%20ES%20Certified%20Products.pdf#page=14",
+        "period": "2024 guide"
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Separate freezer",
+      "oldCohort2020": {
+        "unweightedN": 555,
+        "weightedHomes": 3482535,
+        "meanAnnualEnergy": 427.67
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 339,
+        "weightedHomes": 2060905,
+        "meanAnnualEnergy": 326.22
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "AGEFRZR",
+      "endUseVariable": "KWHFRZ",
+      "filters": {
+        "NUMFREEZ": 1,
+        "SIZFREEZ": 2
+      },
+      "newEnergyStarReference": {
+        "value": 215,
+        "unit": "kWh/year",
+        "description": "ENERGY STAR typical chest freezer; upright reference 395 kWh/year",
+        "sourceUrl": "https://www.energystar.gov/products/freezers",
+        "period": "page checked 2026-12-19",
+        "uprightKwhYear": 395
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Dishwasher",
+      "oldCohort2020": {
+        "unweightedN": 4449,
+        "weightedHomes": 28292555,
+        "meanAnnualEnergy": 110.01
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 2171,
+        "weightedHomes": 13859625,
+        "meanAnnualEnergy": 129.9
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "AGEDW",
+      "endUseVariable": "KWHDWH",
+      "filters": {},
+      "newEnergyStarReference": {
+        "value": 240,
+        "unit": "kWh/year",
+        "description": "maximum ENERGY STAR standard dishwasher test consumption at 215 cycles/year; includes water heating; not RECS machine-only metric",
+        "sourceUrl": "https://www.energystar.gov/products/dishwashers/key_product_criteria",
+        "period": "criteria effective 2023-07-19"
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Clothes washer",
+      "oldCohort2020": {
+        "unweightedN": 5473,
+        "weightedHomes": 34704095,
+        "meanAnnualEnergy": 69.7
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 2698,
+        "weightedHomes": 17321372,
+        "meanAnnualEnergy": 74.23
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "AGECWASH",
+      "endUseVariable": "KWHCW",
+      "filters": {},
+      "newEnergyStarReference": {
+        "value": 105,
+        "unit": "kWh/year",
+        "description": "LG WM5700H*A, 4.5 cu ft certified test energy; test boundary differs from RECS machine end use",
+        "sourceUrl": "https://www.energystar.gov/productfinder/product/certified-clothes-washers/details/2472838/export/pdf/download",
+        "period": "captured 2026-11-02",
+        "epaLaundryCostOldUSDPerYr": 310,
+        "epaLaundryCostNewUSDPerYr": 130,
+        "epaCostSourceUrl": "https://www.energystar.gov/sites/default/files/2024-08/2024%20Quick%20Reference%20Guide%20for%20Promoting%20ES%20Certified%20Products.pdf#page=12"
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Electric clothes dryer",
+      "oldCohort2020": {
+        "unweightedN": 4523,
+        "weightedHomes": 27918129,
+        "meanAnnualEnergy": 697.4
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 1901,
+        "weightedHomes": 11998109,
+        "meanAnnualEnergy": 698.67
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "AGECDRYER",
+      "endUseVariable": "KWHCDR",
+      "filters": {
+        "DRYRFUEL": 5
+      },
+      "newEnergyStarReference": {
+        "value": 607,
+        "unit": "kWh/year",
+        "description": "LG DLE6100*, 7.3 cu-ft electric vented certified; standard test cycle, usage may differ",
+        "sourceUrl": "https://www.energystar.gov/productfinder/product/certified-clothes-dryers/details/2403712/export/pdf/download",
+        "period": "captured 2026-12-02",
+        "cefLbPerKwh": 3.94
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Central air conditioning",
+      "oldCohort2020": {
+        "unweightedN": 288,
+        "weightedHomes": 2821683,
+        "meanAnnualEnergy": 1657.54
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 80,
+        "weightedHomes": 823311,
+        "meanAnnualEnergy": 1553.36
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "ACEQUIPAGE",
+      "endUseVariable": "KWHCOL",
+      "filters": {
+        "ACEQUIPM_PUB": 1,
+        "ACEQUIPAUXTYPE_PUB": 0,
+        "COOLAPT": 0
+      },
+      "newEnergyStarReference": {
+        "value": 15.2,
+        "unit": "SEER2 (Btu/Wh) minimum",
+        "description": "ENERGY STAR CAC split system minimum; up to 20% heating/cooling cost reduction for replacement of >10-year-old systems in EPA guidance",
+        "sourceUrl": "https://www.energystar.gov/sites/default/files/2025-01/ENERGY%20STAR%20Version%206.2%20Central%20Air%20Conditioner%20and%20Heat%20Pump%20Final%20Specification.pdf#page=7",
+        "period": "version 6.2, 2025",
+        "replacementGuidanceSourceUrl": "https://www.energystar.gov/saveathome/heating-cooling/replace",
+        "guidanceSavingsUpToPct": 20
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Central heat pump",
+      "oldCohort2020": {
+        "unweightedN": 321,
+        "weightedHomes": 2401883,
+        "meanAnnualEnergy": 2314.05
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 169,
+        "weightedHomes": 1353882,
+        "meanAnnualEnergy": 2919.21
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "EQUIPAGE",
+      "endUseVariable": "KWHSPH",
+      "filters": {
+        "EQUIPM": 4,
+        "FUELHEAT": 5,
+        "EQUIPAUX": 0
+      },
+      "newEnergyStarReference": {
+        "value": 7.8,
+        "unit": "HSPF2 (Btu/Wh) minimum",
+        "description": "ENERGY STAR split HP; 15.2 SEER2; ducted cold climate HSPF2 >=8.1",
+        "sourceUrl": "https://www.energystar.gov/products/air_source_heat_pumps/key-product-criteria",
+        "period": "page checked 2026-12-19",
+        "coldClimateHSPF2Min": 8.1
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Natural gas furnace",
+      "oldCohort2020": {
+        "unweightedN": 1091,
+        "weightedHomes": 7072184,
+        "meanAnnualEnergy": 42516.85
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 472,
+        "weightedHomes": 3141152,
+        "meanAnnualEnergy": 43404.68
+      },
+      "energyUnit": "thousand Btu/year",
+      "ageVariable": "EQUIPAGE",
+      "endUseVariable": "BTUNGSPH",
+      "filters": {
+        "EQUIPM": 3,
+        "FUELHEAT": 1,
+        "EQUIPAUX": 0
+      },
+      "newEnergyStarReference": {
+        "value": 97,
+        "unit": "AFUE percent minimum US North",
+        "description": "2026 ENERGY STAR gas furnace min 97% North, 95% South",
+        "sourceUrl": "https://www.energystar.gov/products/furnaces/key_product_criteria",
+        "period": "v5.0 effective 2026-07-31",
+        "minimumSouthAFUEPct": 95
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    },
+    {
+      "appliance": "Electric storage water heater",
+      "oldCohort2020": {
+        "unweightedN": 2119,
+        "weightedHomes": 14571737,
+        "meanAnnualEnergy": 2744.8
+      },
+      "referenceNewerCohort2020": {
+        "unweightedN": 825,
+        "weightedHomes": 5588782,
+        "meanAnnualEnergy": 2913.32
+      },
+      "energyUnit": "kWh/year",
+      "ageVariable": "WHEATAGE",
+      "endUseVariable": "KWHWTH",
+      "filters": {
+        "FUELH2O": 5,
+        "WHEATSIZ": [
+          2,
+          3
+        ],
+        "MORETHAN1H2O": 0
+      },
+      "newEnergyStarReference": {
+        "value": 3.3,
+        "unit": "UEF minimum",
+        "description": "ENERGY STAR integrated HPWH; EPA standard electric comparison 70% less energy",
+        "sourceUrl": "https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria",
+        "period": "page checked 2026-12-19",
+        "comparisonSavingsPct": 70,
+        "comparisonSourceUrl": "https://www.energystar.gov/about/how-energy-star-protects-environment/energy-efficiency"
+      },
+      "comparisonNote": "RECS 2020 modeled consumption for users in cohorts; ENERGY STAR reference is a separate test or efficiency metric. No causal savings or age degradation inferred from cohort averages."
+    }
+  ],
+  "standbyPowerBenchmark": {
+    "minPct": 5,
+    "maxPct": 10,
+    "sourceUrl": "https://standby.lbl.gov/",
+    "observationPeriod": "LBL research synthesis; page undated",
+    "checkedAt": "2026-12-19",
+    "unit": "percentage of residential electricity use",
+    "note": "Overlaps RECS categories; do not add to the category shares."
+  },
+  "applianceMethod": "Final RECS survey weights (NWEIGHT). Compare weighted mean for age code 3 (5–9 in 2020) and age code 1 (<2 in 2020). Positive modeled end-use energy only. Current Energy Star references are reported in their native units; they cannot automatically be subtracted from observed use. RECS 2024 consumption scheduled spring 2027."
+}

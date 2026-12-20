@@ -1,0 +1,101 @@
+utilityId,utility,states,residentialCustomers,residentialSalesMWh,residentialRevenueThousandUSD,averageRateCents,monthlyKwh,monthlyBillUSD,year,sourceUrl,fetchedAt,bundledResidentialCustomers,deliveryOnlyResidentialCustomers,bundledRateCents,bundledMonthlyBillUSD,bundledMonthlyKwh,rank
+6452,Florida Power & Light Co,FL,5337118,71155041.0,10399719.0,14.62,1111.01,162.38,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,5337118,0,14.62,162.38,1111.01,1
+14328,Pacific Gas & Electric Co.,CA,5055556,24596544.0,7300830.0,29.68,405.44,120.34,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1738444,3317112,37.52,173.95,463.66,2
+17609,Southern California Edison Co,CA,4627247,25976909.0,7263147.0,27.96,467.83,130.8,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,3262177,1365070,31.48,149.07,473.58,3
+4110,Commonwealth Edison Co,IL,3753924,28016410.0,4427732.2,15.8,621.94,98.29,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,3020130,733794,17.71,107.32,605.92,4
+4226,Consolidated Edison Co-NY Inc,NY,3088999,14093063.0,4970951.0,35.27,380.19,134.1,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,2777072,311927,36.74,137.1,373.2,5
+5416,"Duke Energy Carolinas, LLC",NC;SC,2543170,30785856.0,4133462.3,13.43,1008.78,135.44,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,2543170,0,13.43,135.44,1008.78,6
+19876,Virginia Electric & Power Co,NC;VA,2517958,31687003.0,4774102.8,15.07,1048.7,158.0,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,2517958,0,15.07,158.0,1048.7,7
+7140,Georgia Power Co,GA,2480484,29462359.0,4796297.4,16.28,989.81,161.13,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,2480484,0,16.28,161.13,989.81,8
+5109,DTE Electric Company,MI,2078328,15527577.0,3143805.7,20.25,622.6,126.06,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,2078315,13,20.25,126.06,622.6,9
+15477,Public Service Elec & Gas Co,NJ,2072339,13891078.0,3368322.2,24.25,558.59,135.45,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1978222,94117,25.03,140.45,561.22,10
+14354,PacifiCorp,CA;ID;OR;UT;WA;WY,1867246,18269616.0,2634657.2,14.42,815.35,117.58,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1867246,0,14.42,117.58,815.35,11
+6455,"Duke Energy Florida, LLC",FL,1819962,22032433.0,4046010.0,18.36,1008.83,185.26,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1819962,0,18.36,185.26,1008.83,12
+66101,FirstEnergy Pennsylvania Electric Co,NY;PA,1812335,19239938.0,3214541.4,16.71,884.68,147.81,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1474816,337519,18.76,165.89,884.04,13
+4254,Consumers Energy Co - (MI),MI,1662741,12941281.0,2673800.8,20.66,648.59,134.01,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1662741,0,20.66,134.01,648.59,14
+14940,PECO Energy Co,PA,1538993,14097163.0,2314613.0,16.42,763.33,125.33,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1225334,313659,18.02,136.07,755.29,15
+13573,Niagara Mohawk Power Corp.,NY,1536569,12139029.0,2338559.7,19.26,658.34,126.83,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1449428,87141,19.89,129.73,652.32,16
+3046,Duke Energy Progress - (NC),NC;SC,1527825,19454269.0,2932306.1,15.07,1061.11,159.94,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1527825,0,15.07,159.94,1061.11,17
+13781,Northern States Power Co - Minnesota,MN;ND;SD,1420807,10813601.0,1784717.3,16.5,634.24,104.68,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1420807,0,16.5,104.68,634.24,18
+11208,Los Angeles Department of Water & Power,CA,1415602,7966454.0,2109852.4,26.48,468.97,124.2,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1415602,0,26.48,124.2,468.97,19
+15466,Public Service Co of Colorado,CO,1379910,9674324.0,1538483.8,15.9,584.24,92.91,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1379910,0,15.9,92.91,584.24,20
+16609,San Diego Gas & Electric Co,CA,1378465,4893124.0,1568056.6,32.05,295.81,94.79,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,284416,1094049,45.77,167.87,366.78,21
+14006,Ohio Power Co,OH,1348588,14583927.0,2027030.0,13.9,901.18,125.26,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,537711,810877,18.97,179.1,944.01,22
+195,Alabama Power Co,AL,1342827,18189758.0,3257038.0,17.91,1128.82,202.13,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1342827,0,17.91,202.13,1128.82,23
+14715,PPL Electric Utilities Corp,PA,1311251,14822647.0,2032774.5,13.71,942.02,129.19,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,836316,474935,18.6,163.72,880.28,24
+803,Arizona Public Service Co,AZ,1287097,14921985.0,2541319.9,17.03,966.13,164.54,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1287097,0,17.03,164.54,966.13,25
+54913,NSTAR Electric Company,MA,1274856,8382648.0,1706230.0,20.35,547.95,111.53,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,306795,968061,21.49,101.86,473.96,26
+11804,Massachusetts Electric Co,MA,1231865,8115975.0,1902039.4,23.44,549.03,128.67,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,438150,793715,33.66,163.79,486.52,27
+1167,Baltimore Gas & Electric Co,MD,1220644,12894122.0,2494563.4,19.35,880.28,170.3,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1143710,76934,20.19,177.19,877.7,28
+4176,Connecticut Light & Power Co,CT,1193581,10133998.0,2716060.5,26.8,707.53,189.63,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,995130,198451,28.88,195.35,676.51,29
+15500,Puget Sound Energy Inc,WA,1104338,11434185.0,1944566.1,17.01,862.82,146.74,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1104338,0,17.01,146.74,862.82,30
+19436,Union Electric Co - (MO),MO,1100654,13633524.0,1808473.0,13.26,1032.23,136.92,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1100654,0,13.26,136.92,1032.23,31
+16572,Salt River Project,AZ,1074095,14729479.0,2058553.0,13.98,1142.78,159.71,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1074095,0,13.98,159.71,1142.78,32
+56697,Ameren Illinois Company,IL,1062810,11247967.0,1483086.1,13.19,881.94,116.29,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,587659,475151,16.7,148.32,887.93,33
+20847,Wisconsin Electric Power Co,WI,1056086,8107839.0,1664841.0,20.53,639.77,131.37,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1056086,0,20.53,131.37,639.77,34
+9726,Jersey Central Power & Lt Co,NJ,1047687,9931213.0,1704989.9,17.17,789.93,135.62,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,955852,91835,18.39,144.81,787.66,35
+11171,Long Island Power Authority,NY,1032490,9219087.0,2412977.4,26.17,744.08,194.75,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,1032471,19,26.17,194.75,744.07,36
+11241,Entergy Louisiana LLC,LA,961871,14235276.0,1694005.0,11.9,1233.3,146.76,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,961871,0,11.9,146.76,1233.3,37
+13998,Ohio Edison Co,OH,961084,9682509.0,942729.6,9.74,839.55,81.74,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,265391,695693,16.01,131.45,821.26,38
+13407,Nevada Power Co,NV,933357,9838651.0,1287134.3,13.08,878.43,114.92,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,933357,0,13.08,114.92,878.43,39
+16604,City of San Antonio - (TX),TX,888946,11467604.0,1422390.1,12.4,1075.02,133.34,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,888946,0,12.4,133.34,1075.02,40
+15270,Potomac Electric Power Co,DC;MD,883572,8075207.0,1640722.0,20.32,761.61,154.74,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,822606,60966,21.47,160.86,749.28,41
+15248,Portland General Electric Co,OR,840457,7596298.0,1427685.0,18.79,753.19,141.56,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,840457,0,18.79,141.56,753.19,42
+733,Appalachian Power Co,VA;WV,815235,10908725.0,1862980.0,17.08,1115.09,190.43,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,815235,0,17.08,190.43,1115.09,43
+15470,"Duke Energy Indiana, LLC",IN,808572,9625405.0,1441596.0,14.98,992.02,148.57,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,808572,0,14.98,148.57,992.02,44
+13511,New York State Elec & Gas Corp,NY,793702,7110045.0,1564738.9,22.01,746.51,164.29,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,747709,45993,22.59,168.05,744.06,45
+14063,Oklahoma Gas & Electric Co,AR;OK,774864,9722632.0,1208440.5,12.43,1045.63,129.96,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,774864,0,12.43,129.96,1045.63,46
+18454,Tampa Electric Co,FL,768806,10308608.0,1785631.9,17.32,1117.38,193.55,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,768806,0,17.32,193.55,1117.38,47
+12341,MidAmerican Energy Co,IA;IL;SD,717275,7067599.0,783162.6,11.08,821.12,90.99,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,717275,0,11.08,90.99,821.12,48
+17539,"Dominion Energy South Carolina, Inc",SC,712679,8826931.0,1448334.4,16.41,1032.13,169.35,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,712679,0,16.41,169.35,1032.13,49
+3542,Duke Energy Ohio Inc,OH,700265,7766708.0,899050.8,11.58,924.26,106.99,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,277897,422368,16.83,154.05,915.49,50
+3755,Cleveland Electric Illum Co,OH,677581,5639735.0,523827.8,9.29,693.61,64.42,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,137419,540162,16.22,103.09,635.64,51
+814,Entergy Arkansas LLC,AR;TN,612255,7970273.0,1064748.3,13.36,1084.82,144.92,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,612255,0,13.36,144.92,1084.82,52
+16534,Sacramento Municipal Util Dist,CA,601275,4781689.0,904939.8,18.93,662.72,125.42,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,601275,0,18.93,125.42,662.72,53
+3266,Central Maine Power Co,ME,584462,3754831.0,999539.0,26.62,535.37,142.52,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,537632,46830,27.41,147.32,537.57,54
+9191,Idaho Power Co,ID;OR,554211,6010292.0,708143.2,11.78,903.73,106.48,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,554211,0,11.78,106.48,903.73,55
+5487,Duquesne Light Co,PA,553124,4089813.0,858061.9,20.98,616.17,129.28,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,437551,115573,23.47,143.33,610.68,56
+9324,Indiana Michigan Power Co,IN;MI,537980,5473181.0,939694.0,17.17,847.8,145.56,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,537980,0,17.17,145.56,847.8,57
+10000,Evergy Metro,KS;MO,523588,5610241.0,752316.2,13.41,892.92,119.74,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,523588,0,13.41,119.74,892.92,58
+1015,Austin Energy,TX,522446,5234369.0,687956.4,13.14,834.91,109.73,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,522446,0,13.14,109.73,834.91,59
+963,Atlantic City Electric Co,NJ,509015,3881805.0,961494.5,24.77,635.51,157.41,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,473195,35820,25.84,164.27,635.82,60
+15474,Public Service Co of Oklahoma,OK,506245,6196971.0,882058.9,14.23,1020.09,145.2,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,506245,0,14.23,145.2,1020.09,61
+15473,Public Service Co of NM,NM,496914,3311808.0,541563.6,16.35,555.4,90.82,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,496914,0,16.35,90.82,555.4,62
+5027,Delmarva Power,DE;MD,493163,5468703.0,1035727.9,18.94,924.09,175.01,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,460632,32531,19.69,182.38,926.4,63
+9617,JEA,FL,479288,6081248.0,841905.0,13.84,1057.34,146.38,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,479288,0,13.84,146.38,1057.34,64
+10171,Kentucky Utilities Co,KY;VA,476780,6679999.0,806193.9,12.07,1167.55,140.91,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,476780,0,12.07,140.91,1167.55,65
+17698,Southwestern Electric Power Co,AR;LA;TX,473880,6276248.0,822116.3,13.1,1103.7,144.57,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,473880,0,13.1,144.57,1103.7,66
+16868,City of Seattle - (WA),WA,472309,3364383.0,495811.0,14.74,593.61,87.48,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,472309,0,14.74,87.48,593.61,67
+9273,AES Indiana,IN,469634,5304187.0,779340.8,14.69,941.19,138.29,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,469634,0,14.69,138.29,941.19,68
+4922,Dayton Power & Light Co,OH,469317,5521733.0,542141.0,9.82,980.46,96.26,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,142651,326666,16.12,158.08,980.47,69
+55937,Entergy Texas Inc.,TX,469094,6961576.0,967273.6,13.89,1236.71,171.83,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,469094,0,13.89,171.83,1236.71,70
+15472,Public Service Co of NH,NH,464024,3531844.0,696822.6,19.73,634.28,125.14,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,263458,200566,24.17,149.82,619.89,71
+13214,The Narragansett Electric Co,RI,458174,3033324.0,795344.2,26.22,551.71,144.66,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,338735,119439,29.45,165.83,563.1,72
+20856,Wisconsin Power & Light Co,WI,440746,3671311.0,678136.0,18.47,694.15,128.22,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,440746,0,18.47,128.22,694.15,73
+13756,Northern Indiana Pub Serv Co,IN,433889,3498927.0,771372.0,22.05,672.01,148.15,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,433889,0,22.05,148.15,672.01,74
+13216,Nashville Electric Service,TN,424808,5300875.0,744281.0,14.04,1039.86,146.0,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,424808,0,14.04,146.0,1039.86,75
+14626,"Pedernales Electric Coop, Inc",TX,420753,6067482.0,773716.9,12.75,1201.71,153.24,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,420753,0,12.75,153.24,1201.71,76
+9417,Interstate Power and Light Co,IA,419451,3721680.0,661272.0,17.77,739.4,131.38,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,419451,0,17.77,131.38,739.4,77
+5701,El Paso Electric Co,NM;TX,417578,3472354.0,451877.0,13.01,692.96,90.18,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,417578,0,13.01,90.18,692.96,78
+24211,Tucson Electric Power Co,AZ,416268,3915228.0,582541.8,14.88,783.8,116.62,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,416268,0,14.88,116.62,783.8,79
+20860,Wisconsin Public Service Corp,WI,415643,3071747.0,528357.5,17.2,615.86,105.93,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,415643,0,17.2,105.93,615.86,80
+15263,The Potomac Edison Company,MD;WV,396593,5550620.0,797825.1,14.37,1166.31,167.64,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,390653,5940,14.55,169.4,1164.64,81
+11249,Louisville Gas & Electric Co,KY,388146,4362948.0,542032.0,12.42,936.71,116.37,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,388146,0,12.42,116.37,936.71,82
+12293,City of Memphis - (TN),TN,385015,5274304.0,698521.0,13.24,1141.58,151.19,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,385015,0,13.24,151.19,1141.58,83
+12685,Entergy Mississippi LLC,MS,384493,5584207.0,774235.1,13.86,1210.3,167.8,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,384493,0,13.86,167.8,1210.3,84
+20169,Avista Corp,ID;MT;WA,376350,4113837.0,550171.2,13.37,910.91,121.82,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,376350,0,13.37,121.82,910.91,85
+14127,Omaha Public Power District,NE,368728,4022579.0,534435.0,13.29,909.11,120.78,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,368728,0,13.29,120.78,909.11,86
+16183,Rochester Gas & Electric Corp,NY,353617,2983031.0,618205.7,20.72,702.98,145.69,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,302692,50925,22.01,153.76,698.69,87
+17470,PUD No 1 of Snohomish County - (WA),WA,349905,3936248.0,475669.0,12.08,937.46,113.29,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,349905,0,12.08,113.29,937.46,88
+22500,"Evergy Kansas Central, Inc",KS,343712,3507622.0,510538.5,14.56,850.43,123.78,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,343712,0,14.56,123.78,850.43,89
+17166,Sierra Pacific Power Co,NV,334961,2666452.0,363977.5,13.65,663.37,90.55,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,334961,0,13.65,90.55,663.37,90
+12796,Monongahela Power Co,WV,334336,3738727.0,534866.6,14.31,931.88,133.32,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,334336,0,14.31,133.32,931.88,91
+12825,NorthWestern Energy LLC - (MT),MT;WY,334012,2833871.0,408706.4,14.42,707.03,101.97,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,334010,2,14.42,101.97,707.03,92
+17718,Southwestern Public Service Co,NM;TX,324888,3695914.0,502333.9,13.59,948.0,128.85,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,324888,0,13.59,128.85,948.0,93
+19497,United Illuminating Co,CT,314909,2142678.0,678624.6,31.67,567.01,179.58,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,261151,53758,35.4,182.78,516.27,94
+12470,Middle Tennessee E M C,TN,311520,4841728.0,603982.0,12.47,1295.19,161.57,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,311520,0,12.47,161.57,1295.19,95
+5078,"Denton County Elec Coop, Inc",TX,310805,4445321.0,585802.5,13.18,1191.88,157.07,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,310805,0,13.18,157.07,1191.88,96
+12698,Evergy Missouri West,MO,308573,3688333.0,446223.1,12.1,996.07,120.51,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,308573,0,12.1,120.51,996.07,97
+10005,"Evergy Kansas South, Inc",KS,305665,3148617.0,457733.0,14.54,858.41,124.79,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,305665,0,14.54,124.79,858.41,98
+18997,The Toledo Edison Co,OH,279678,2613000.0,274603.6,10.51,778.57,81.82,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,85959,193719,16.49,127.14,771.24,99
+19547,Hawaiian Electric Co Inc,HI,276853,1556303.0,630896.5,40.54,468.45,189.9,2025,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,2026-12-19,276853,0,40.54,189.9,468.45,100

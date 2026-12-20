@@ -1,0 +1,476 @@
+{
+  "sourceUrls": [
+    "https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_dmcf_a.htm",
+    "https://www.eia.gov/petroleum/heatingoilpropane/",
+    "https://www.eia.gov/tools/faqs/faq.php?id=45&t=9"
+  ],
+  "observationPeriod": "natural gas calendar 2025; propane and heating oil 2026-12-14",
+  "fetchedAt": "2026-12-19",
+  "units": {
+    "naturalGas": "USD/Mcf, USD/therm, USD/MMBtu",
+    "propane": "USD/US gallon",
+    "heatingOil": "USD/US gallon"
+  },
+  "conversion": "2025 US end-use average heat content 1,037 Btu/cf; USD/Mcf / 10.37 = USD/therm; /1.037 = USD/MMBtu; actual local heat content varies.",
+  "records": [
+    {
+      "state": "AL",
+      "name": "Alabama",
+      "naturalGasUSDPerMcf": 17.74,
+      "naturalGasUSDPerTherm": 1.71,
+      "naturalGasUSDPerMMBtu": 17.11,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "AK",
+      "name": "Alaska",
+      "naturalGasUSDPerMcf": 12.95,
+      "naturalGasUSDPerTherm": 1.25,
+      "naturalGasUSDPerMMBtu": 12.49,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "naturalGasUSDPerMcf": 18.78,
+      "naturalGasUSDPerTherm": 1.81,
+      "naturalGasUSDPerMMBtu": 18.11,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "naturalGasUSDPerMcf": 19.16,
+      "naturalGasUSDPerTherm": 1.85,
+      "naturalGasUSDPerMMBtu": 18.48,
+      "propaneUSDPerGallon": 2.735,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "naturalGasUSDPerMcf": 21.07,
+      "naturalGasUSDPerTherm": 2.03,
+      "naturalGasUSDPerMMBtu": 20.32,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "naturalGasUSDPerMcf": 11.08,
+      "naturalGasUSDPerTherm": 1.07,
+      "naturalGasUSDPerMMBtu": 10.68,
+      "propaneUSDPerGallon": 2.518,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "naturalGasUSDPerMcf": 17.12,
+      "naturalGasUSDPerTherm": 1.65,
+      "naturalGasUSDPerMMBtu": 16.51,
+      "propaneUSDPerGallon": 4.286,
+      "heatingOilUSDPerGallon": 4.479
+    },
+    {
+      "state": "DE",
+      "name": "Delaware",
+      "naturalGasUSDPerMcf": 15.97,
+      "naturalGasUSDPerTherm": 1.54,
+      "naturalGasUSDPerMMBtu": 15.4,
+      "propaneUSDPerGallon": 3.958,
+      "heatingOilUSDPerGallon": 5.23
+    },
+    {
+      "state": "DC",
+      "name": "District of Columbia",
+      "naturalGasUSDPerMcf": 16.68,
+      "naturalGasUSDPerTherm": 1.61,
+      "naturalGasUSDPerMMBtu": 16.08,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "naturalGasUSDPerMcf": 25.51,
+      "naturalGasUSDPerTherm": 2.46,
+      "naturalGasUSDPerMMBtu": 24.6,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "naturalGasUSDPerMcf": 18.48,
+      "naturalGasUSDPerTherm": 1.78,
+      "naturalGasUSDPerMMBtu": 17.82,
+      "propaneUSDPerGallon": 3.296,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "HI",
+      "name": "Hawaii",
+      "naturalGasUSDPerMcf": 52.38,
+      "naturalGasUSDPerTherm": 5.05,
+      "naturalGasUSDPerMMBtu": 50.51,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "ID",
+      "name": "Idaho",
+      "naturalGasUSDPerMcf": 7.69,
+      "naturalGasUSDPerTherm": 0.74,
+      "naturalGasUSDPerMMBtu": 7.42,
+      "propaneUSDPerGallon": 2.729,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "IL",
+      "name": "Illinois",
+      "naturalGasUSDPerMcf": 11.25,
+      "naturalGasUSDPerTherm": 1.08,
+      "naturalGasUSDPerMMBtu": 10.85,
+      "propaneUSDPerGallon": 2.039,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "IN",
+      "name": "Indiana",
+      "naturalGasUSDPerMcf": 11.71,
+      "naturalGasUSDPerTherm": 1.13,
+      "naturalGasUSDPerMMBtu": 11.29,
+      "propaneUSDPerGallon": 2.793,
+      "heatingOilUSDPerGallon": 4.12
+    },
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "naturalGasUSDPerMcf": 10.6,
+      "naturalGasUSDPerTherm": 1.02,
+      "naturalGasUSDPerMMBtu": 10.22,
+      "propaneUSDPerGallon": 1.778,
+      "heatingOilUSDPerGallon": 4.215
+    },
+    {
+      "state": "KS",
+      "name": "Kansas",
+      "naturalGasUSDPerMcf": 14.46,
+      "naturalGasUSDPerTherm": 1.39,
+      "naturalGasUSDPerMMBtu": 13.94,
+      "propaneUSDPerGallon": 2.29,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "KY",
+      "name": "Kentucky",
+      "naturalGasUSDPerMcf": 14.3,
+      "naturalGasUSDPerTherm": 1.38,
+      "naturalGasUSDPerMMBtu": 13.79,
+      "propaneUSDPerGallon": 2.791,
+      "heatingOilUSDPerGallon": 4.622
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "naturalGasUSDPerMcf": 17.51,
+      "naturalGasUSDPerTherm": 1.69,
+      "naturalGasUSDPerMMBtu": 16.89,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "ME",
+      "name": "Maine",
+      "naturalGasUSDPerMcf": 19.31,
+      "naturalGasUSDPerTherm": 1.86,
+      "naturalGasUSDPerMMBtu": 18.62,
+      "propaneUSDPerGallon": 3.602,
+      "heatingOilUSDPerGallon": 4.833
+    },
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "naturalGasUSDPerMcf": 17.13,
+      "naturalGasUSDPerTherm": 1.65,
+      "naturalGasUSDPerMMBtu": 16.52,
+      "propaneUSDPerGallon": 3.951,
+      "heatingOilUSDPerGallon": 5.16
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "naturalGasUSDPerMcf": 25.22,
+      "naturalGasUSDPerTherm": 2.43,
+      "naturalGasUSDPerMMBtu": 24.32,
+      "propaneUSDPerGallon": 3.744,
+      "heatingOilUSDPerGallon": 4.843
+    },
+    {
+      "state": "MI",
+      "name": "Michigan",
+      "naturalGasUSDPerMcf": 10.97,
+      "naturalGasUSDPerTherm": 1.06,
+      "naturalGasUSDPerMMBtu": 10.58,
+      "propaneUSDPerGallon": 2.496,
+      "heatingOilUSDPerGallon": 4.214
+    },
+    {
+      "state": "MN",
+      "name": "Minnesota",
+      "naturalGasUSDPerMcf": 10.97,
+      "naturalGasUSDPerTherm": 1.06,
+      "naturalGasUSDPerMMBtu": 10.58,
+      "propaneUSDPerGallon": 2.168,
+      "heatingOilUSDPerGallon": 4.37
+    },
+    {
+      "state": "MS",
+      "name": "Mississippi",
+      "naturalGasUSDPerMcf": 15.94,
+      "naturalGasUSDPerTherm": 1.54,
+      "naturalGasUSDPerMMBtu": 15.37,
+      "propaneUSDPerGallon": 3.217,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "MO",
+      "name": "Missouri",
+      "naturalGasUSDPerMcf": 15.04,
+      "naturalGasUSDPerTherm": 1.45,
+      "naturalGasUSDPerMMBtu": 14.5,
+      "propaneUSDPerGallon": 2.317,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "MT",
+      "name": "Montana",
+      "naturalGasUSDPerMcf": 9.13,
+      "naturalGasUSDPerTherm": 0.88,
+      "naturalGasUSDPerMMBtu": 8.8,
+      "propaneUSDPerGallon": 2.388,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "NE",
+      "name": "Nebraska",
+      "naturalGasUSDPerMcf": 11.46,
+      "naturalGasUSDPerTherm": 1.11,
+      "naturalGasUSDPerMMBtu": 11.05,
+      "propaneUSDPerGallon": 1.82,
+      "heatingOilUSDPerGallon": 3.947
+    },
+    {
+      "state": "NV",
+      "name": "Nevada",
+      "naturalGasUSDPerMcf": 13.14,
+      "naturalGasUSDPerTherm": 1.27,
+      "naturalGasUSDPerMMBtu": 12.67,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "NH",
+      "name": "New Hampshire",
+      "naturalGasUSDPerMcf": 18.61,
+      "naturalGasUSDPerTherm": 1.79,
+      "naturalGasUSDPerMMBtu": 17.95,
+      "propaneUSDPerGallon": 3.864,
+      "heatingOilUSDPerGallon": 4.917
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
+      "naturalGasUSDPerMcf": 14.18,
+      "naturalGasUSDPerTherm": 1.37,
+      "naturalGasUSDPerMMBtu": 13.67,
+      "propaneUSDPerGallon": 4.113,
+      "heatingOilUSDPerGallon": 5.044
+    },
+    {
+      "state": "NM",
+      "name": "New Mexico",
+      "naturalGasUSDPerMcf": 10.3,
+      "naturalGasUSDPerTherm": 0.99,
+      "naturalGasUSDPerMMBtu": 9.93,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "NY",
+      "name": "New York",
+      "naturalGasUSDPerMcf": 17.6,
+      "naturalGasUSDPerTherm": 1.7,
+      "naturalGasUSDPerMMBtu": 16.97,
+      "propaneUSDPerGallon": 3.783,
+      "heatingOilUSDPerGallon": 5.114
+    },
+    {
+      "state": "NC",
+      "name": "North Carolina",
+      "naturalGasUSDPerMcf": 18.71,
+      "naturalGasUSDPerTherm": 1.8,
+      "naturalGasUSDPerMMBtu": 18.04,
+      "propaneUSDPerGallon": 3.742,
+      "heatingOilUSDPerGallon": 4.838
+    },
+    {
+      "state": "ND",
+      "name": "North Dakota",
+      "naturalGasUSDPerMcf": 9.5,
+      "naturalGasUSDPerTherm": 0.92,
+      "naturalGasUSDPerMMBtu": 9.16,
+      "propaneUSDPerGallon": 1.841,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "OH",
+      "name": "Ohio",
+      "naturalGasUSDPerMcf": 13.93,
+      "naturalGasUSDPerTherm": 1.34,
+      "naturalGasUSDPerMMBtu": 13.43,
+      "propaneUSDPerGallon": 2.858,
+      "heatingOilUSDPerGallon": 4.35
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "naturalGasUSDPerMcf": 14.37,
+      "naturalGasUSDPerTherm": 1.39,
+      "naturalGasUSDPerMMBtu": 13.86,
+      "propaneUSDPerGallon": 2.485,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "OR",
+      "name": "Oregon",
+      "naturalGasUSDPerMcf": 16.71,
+      "naturalGasUSDPerTherm": 1.61,
+      "naturalGasUSDPerMMBtu": 16.11,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "naturalGasUSDPerMcf": 15.05,
+      "naturalGasUSDPerTherm": 1.45,
+      "naturalGasUSDPerMMBtu": 14.51,
+      "propaneUSDPerGallon": 3.259,
+      "heatingOilUSDPerGallon": 4.63
+    },
+    {
+      "state": "RI",
+      "name": "Rhode Island",
+      "naturalGasUSDPerMcf": 21.43,
+      "naturalGasUSDPerTherm": 2.07,
+      "naturalGasUSDPerMMBtu": 20.67,
+      "propaneUSDPerGallon": 4.086,
+      "heatingOilUSDPerGallon": 4.734
+    },
+    {
+      "state": "SC",
+      "name": "South Carolina",
+      "naturalGasUSDPerMcf": 17.38,
+      "naturalGasUSDPerTherm": 1.68,
+      "naturalGasUSDPerMMBtu": 16.76,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "SD",
+      "name": "South Dakota",
+      "naturalGasUSDPerMcf": 9.81,
+      "naturalGasUSDPerTherm": 0.95,
+      "naturalGasUSDPerMMBtu": 9.46,
+      "propaneUSDPerGallon": 1.958,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "naturalGasUSDPerMcf": 11.71,
+      "naturalGasUSDPerTherm": 1.13,
+      "naturalGasUSDPerMMBtu": 11.29,
+      "propaneUSDPerGallon": 3.444,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "naturalGasUSDPerMcf": 19.59,
+      "naturalGasUSDPerTherm": 1.89,
+      "naturalGasUSDPerMMBtu": 18.89,
+      "propaneUSDPerGallon": 3.224,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "UT",
+      "name": "Utah",
+      "naturalGasUSDPerMcf": 10.19,
+      "naturalGasUSDPerTherm": 0.98,
+      "naturalGasUSDPerMMBtu": 9.83,
+      "propaneUSDPerGallon": 2.558,
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "VT",
+      "name": "Vermont",
+      "naturalGasUSDPerMcf": 18.0,
+      "naturalGasUSDPerTherm": 1.74,
+      "naturalGasUSDPerMMBtu": 17.36,
+      "propaneUSDPerGallon": 3.884,
+      "heatingOilUSDPerGallon": 4.672
+    },
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "naturalGasUSDPerMcf": 16.83,
+      "naturalGasUSDPerTherm": 1.62,
+      "naturalGasUSDPerMMBtu": 16.23,
+      "propaneUSDPerGallon": 3.754,
+      "heatingOilUSDPerGallon": 4.954
+    },
+    {
+      "state": "WA",
+      "name": "Washington",
+      "naturalGasUSDPerMcf": 16.84,
+      "naturalGasUSDPerTherm": 1.62,
+      "naturalGasUSDPerMMBtu": 16.24,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "WV",
+      "name": "West Virginia",
+      "naturalGasUSDPerMcf": 13.79,
+      "naturalGasUSDPerTherm": 1.33,
+      "naturalGasUSDPerMMBtu": 13.3,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    },
+    {
+      "state": "WI",
+      "name": "Wisconsin",
+      "naturalGasUSDPerMcf": 10.74,
+      "naturalGasUSDPerTherm": 1.04,
+      "naturalGasUSDPerMMBtu": 10.36,
+      "propaneUSDPerGallon": 2.15,
+      "heatingOilUSDPerGallon": 4.148
+    },
+    {
+      "state": "WY",
+      "name": "Wyoming",
+      "naturalGasUSDPerMcf": 11.74,
+      "naturalGasUSDPerTherm": 1.13,
+      "naturalGasUSDPerMMBtu": 11.32,
+      "propaneStatus": "state price not surveyed/published",
+      "heatingOilStatus": "state price not surveyed/published"
+    }
+  ]
+}
